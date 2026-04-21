@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.tar
+*.log
+positions.yaml
+data/
+loki/data/
+grafana/data/
+promtail/*.exe
+loki/*.exe
